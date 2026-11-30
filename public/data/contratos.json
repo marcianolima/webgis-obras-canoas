@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T21:35:28.612531+00:00",
+  "updatedAt": "2026-11-30T22:46:40.947057+00:00",
   "source": "https://pncp.gov.br/api/consulta/v1/contratos",
   "orgaoCnpj": "88577416000118",
   "note": "TRIAGEM CONSERVADORA: contratos candidatos de obras físicas, manutenção de infraestrutura e projetos técnicos. Não são execução física confirmada, despesa paga nem obras geolocalizadas. Bairro somente quando mencionado explicitamente no objeto documental.",
@@ -945,7 +945,7 @@
     }
   ],
   "janelaConsultada": {
-    "inicio": "2026-07-26",
-    "fim": "2026-11-23"
+    "inicio": "2026-08-02",
+    "fim": "2026-11-30"
   }
 }
