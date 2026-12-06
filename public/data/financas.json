@@ -1,9 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-04T01:17:57.445439+00:00",
+  "updatedAt": "2026-12-06T18:43:20.917233+00:00",
   "source": "https://apidatalake.tesouro.gov.br/docs/siconfi/",
   "note": "Linha INVESTIMENTOS (sem InvestimentosIntra) do RREO-Anexo 01; valores declarados pelo município. Não somar colunas PAGAS/LIQUIDADAS/EMPENHADAS ou atribuir a bairros. Linhas ambíguas são omitidas.",
   "observacoes": [
+    {
+      "ano": 2026,
+      "categoria": "Investimentos — despesas pagas até 5º bimestre",
+      "valor": 47135619.51,
+      "fonte": "https://apidatalake.tesouro.gov.br/ords/cdwhprd/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo+01&id_ente=4304606",
+      "anexo": "RREO-Anexo 01",
+      "bimestre": 5,
+      "rubrica": "INVESTIMENTOS",
+      "coluna": "DESPESAS PAGAS ATÉ O BIMESTRE (j)",
+      "abrangencia": "municipal"
+    },
     {
       "ano": 2026,
       "categoria": "Investimentos — despesas pagas até 4º bimestre",
@@ -17,6 +28,17 @@
     },
     {
       "ano": 2026,
+      "categoria": "Investimentos — despesas liquidadas até 5º bimestre",
+      "valor": 57278206.2,
+      "fonte": "https://apidatalake.tesouro.gov.br/ords/cdwhprd/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo+01&id_ente=4304606",
+      "anexo": "RREO-Anexo 01",
+      "bimestre": 5,
+      "rubrica": "INVESTIMENTOS",
+      "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
+      "abrangencia": "municipal"
+    },
+    {
+      "ano": 2026,
       "categoria": "Investimentos — despesas liquidadas até 4º bimestre",
       "valor": 34616526.2,
       "fonte": "https://apidatalake.tesouro.gov.br/ords/cdwhprd/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=4&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo+01&id_ente=4304606",
@@ -24,6 +46,17 @@
       "bimestre": 4,
       "rubrica": "INVESTIMENTOS",
       "coluna": "DESPESAS LIQUIDADAS ATÉ O BIMESTRE (h)",
+      "abrangencia": "municipal"
+    },
+    {
+      "ano": 2026,
+      "categoria": "Investimentos — despesas empenhadas até 5º bimestre",
+      "valor": 155143852.15,
+      "fonte": "https://apidatalake.tesouro.gov.br/ords/cdwhprd/siconfi/tt/rreo?an_exercicio=2026&nr_periodo=5&co_tipo_demonstrativo=RREO&no_anexo=RREO-Anexo+01&id_ente=4304606",
+      "anexo": "RREO-Anexo 01",
+      "bimestre": 5,
+      "rubrica": "INVESTIMENTOS",
+      "coluna": "DESPESAS EMPENHADAS ATÉ O BIMESTRE (f)",
       "abrangencia": "municipal"
     },
     {
@@ -170,5 +203,5 @@
       "abrangencia": "municipal"
     }
   ],
-  "anosConsultados": 6
+  "anosConsultados": 5
 }
