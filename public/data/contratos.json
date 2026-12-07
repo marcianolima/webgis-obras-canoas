@@ -1,10 +1,38 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T22:46:40.947057+00:00",
+  "updatedAt": "2026-12-07T23:08:10.469684+00:00",
   "source": "https://pncp.gov.br/api/consulta/v1/contratos",
   "orgaoCnpj": "88577416000118",
   "note": "TRIAGEM CONSERVADORA: contratos candidatos de obras físicas, manutenção de infraestrutura e projetos técnicos. Não são execução física confirmada, despesa paga nem obras geolocalizadas. Bairro somente quando mencionado explicitamente no objeto documental.",
   "items": [
+    {
+      "id": "88577416000118-2-000580/2026",
+      "numero": "296",
+      "objeto": "Contratação de pessoa jurídica na área de\r\narquitetura e/ou engenharia para a prestação de\r\nserviços técnicos de arquitetura e engenharia,\r\nem atendimento à demanda da Secretaria\r\nMunicipal de Projetos e Captação de Recursos.",
+      "fornecedor": "AEROGEO AEROFOTOGRAMETRIA, GEOPROCESSAMENTO E ENGENHARIA LTDA",
+      "valor": 34090.56,
+      "data": "2026-12-03",
+      "url_fonte": "https://pncp.gov.br/api/pncp/v1/orgaos/88577416000118/contratos/2026/580",
+      "obra_id": null,
+      "classificacao": "projeto_tecnico",
+      "codigo_municipio_unidade": "4304606",
+      "numeroControlePNCP": "88577416000118-2-000580/2026",
+      "bairro": null
+    },
+    {
+      "id": "88577416000118-2-000581/2026",
+      "numero": "339",
+      "objeto": "Contratação de pessoa jurídica na área de\r\narquitetura e/ou engenharia para a prestação de\r\nserviços técnicos de arquitetura e engenharia,\r\nem atendimento à demanda da Secretaria\r\nMunicipal de Projetos, Captação de Recursos e\r\nParcerias.",
+      "fornecedor": "AEROGEO AEROFOTOGRAMETRIA, GEOPROCESSAMENTO E ENGENHARIA LTDA",
+      "valor": 267000.0,
+      "data": "2026-12-03",
+      "url_fonte": "https://pncp.gov.br/api/pncp/v1/orgaos/88577416000118/contratos/2026/581",
+      "obra_id": null,
+      "classificacao": "projeto_tecnico",
+      "codigo_municipio_unidade": "4304606",
+      "numeroControlePNCP": "88577416000118-2-000581/2026",
+      "bairro": null
+    },
     {
       "id": "88577416000118-2-000567/2026",
       "numero": "215",
@@ -60,6 +88,20 @@
       "codigo_municipio_unidade": "4304606",
       "numeroControlePNCP": "88577416000118-2-000532/2026",
       "bairro": null
+    },
+    {
+      "id": "88577416000118-2-000573/2026",
+      "numero": "404",
+      "objeto": "Contratação de pessoa jurídica da área de arquitetura e/ou engenharia para execução dos serviços remanescentes da obra da Escola Municipal de Ensino Fundamental General Neto, localizada na Rua José Danilo Menezes, n/ 150, Bairro Olaria",
+      "fornecedor": "M7 CONSTRUCOES LTDA",
+      "valor": 4302405.06,
+      "data": "2026-10-22",
+      "url_fonte": "https://pncp.gov.br/api/pncp/v1/orgaos/88577416000118/contratos/2026/573",
+      "obra_id": null,
+      "classificacao": "obra_fisica_candidata",
+      "codigo_municipio_unidade": "4304606",
+      "numeroControlePNCP": "88577416000118-2-000573/2026",
+      "bairro": "Olaria"
     },
     {
       "id": "88577416000118-2-000481/2026",
@@ -945,7 +987,7 @@
     }
   ],
   "janelaConsultada": {
-    "inicio": "2026-08-02",
-    "fim": "2026-11-30"
+    "inicio": "2026-08-09",
+    "fim": "2026-12-07"
   }
 }
