@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T19:16:19.707599+00:00",
+  "updatedAt": "2026-12-28T20:15:08.103877+00:00",
   "source": "https://pncp.gov.br/api/consulta/v1/contratos",
   "orgaoCnpj": "88577416000118",
   "note": "TRIAGEM CONSERVADORA: contratos candidatos de obras físicas, manutenção de infraestrutura e projetos técnicos. Não são execução física confirmada, despesa paga nem obras geolocalizadas. Bairro somente quando mencionado explicitamente no objeto documental.",
@@ -31,6 +31,20 @@
       "classificacao": "projeto_tecnico",
       "codigo_municipio_unidade": "4304606",
       "numeroControlePNCP": "88577416000118-2-000581/2026",
+      "bairro": null
+    },
+    {
+      "id": "88577416000118-2-000615/2026",
+      "numero": "443",
+      "objeto": "Contratação de pessoa jurídica na área de arquitetura e/ou engenharia para a prestação de serviços técnicos de arquitetura e engenharia, em atendimento à demanda da Secretaria Municipal de Projetos e Captação de Recursos.",
+      "fornecedor": "MORAIS SONDAGENS LTDA",
+      "valor": 171086.4,
+      "data": "2026-12-02",
+      "url_fonte": "https://pncp.gov.br/api/pncp/v1/orgaos/88577416000118/contratos/2026/615",
+      "obra_id": null,
+      "classificacao": "projeto_tecnico",
+      "codigo_municipio_unidade": "4304606",
+      "numeroControlePNCP": "88577416000118-2-000615/2026",
       "bairro": null
     },
     {
@@ -987,7 +1001,7 @@
     }
   ],
   "janelaConsultada": {
-    "inicio": "2026-08-23",
-    "fim": "2026-12-21"
+    "inicio": "2026-08-30",
+    "fim": "2026-12-28"
   }
 }
